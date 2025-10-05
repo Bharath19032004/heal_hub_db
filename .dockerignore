@@ -1,0 +1,78 @@
+# Dependencies
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production build (will be created during Docker build)
+dist
+build
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv
+env
+.venv
+.env
+
+# Jupyter notebooks
+*.ipynb
+
+# Documentation
+README.md
+docs/
+*.md
+
+# Testing
+coverage/
+.nyc_output
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large media files (keep only necessary ones)
+backend/patient_audio/*.wav
+backend/patient_photos/*.jpg
+backend/patient_photos/*.png
+
+# Docker files
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Scripts
+*.ps1
+*.sh
+
+# Convert folder (development only)
+convert/

@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  hypernasality-app:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      - PORT=7860
+      - HOST=0.0.0.0
+      - PYTHONPATH=/app
+      - DEBUG=false
+    volumes:
+      # Optional: Mount local directories for development
+      # - ./backend/patient_audio:/app/backend/patient_audio
+      # - ./backend/patient_photos:/app/backend/patient_photos
+    restart: unless-stopped
+    container_name: hypernasality-local
+    
+  # Optional: Add MongoDB for full local development
+  # mongodb:
+  #   image: mongo:7.0
+  #   ports:
+  #     - "27017:27017"
+  #   environment:
+  #     MONGO_INITDB_ROOT_USERNAME: admin
+  #     MONGO_INITDB_ROOT_PASSWORD: password
+  #   volumes:
+  #     - mongodb_data:/data/db
+  #   container_name: hypernasality-mongo
+
+# volumes:
+#   mongodb_data:
